@@ -1,0 +1,163 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+nav{
+    background:#2e7d32;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+}
+
+nav li{
+    margin:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    background-image:url("wildlife.jpg");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.stats{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    padding:40px;
+}
+
+.card{
+    width:220px;
+    background:white;
+    padding:25px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+.search-section{
+    text-align:center;
+    padding:40px;
+}
+
+.search-section input{
+    padding:10px;
+}
+
+.search-section button{
+    padding:10px 20px;
+}
+
+.chart-section{
+    padding:40px;
+}
+
+.table-section{
+    padding:40px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+th,
+td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+
+th{
+    background:#2e7d32;
+    color:white;
+}
+
+.contact{
+    text-align:center;
+    padding:40px;
+}
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.form-section{
+    background:white;
+    width:80%;
+    max-width:700px;
+    margin:40px auto;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.form-section h2{
+    text-align:center;
+    color:#1b5e20;
+    margin-bottom:20px;
+}
+
+#touristForm{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+#touristForm input,
+#touristForm select,
+#touristForm textarea{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+#touristForm button{
+    padding:12px;
+    background:#2e7d32;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+#touristForm button:hover{
+    background:#1b5e20;
+}
+
+#formMessage{
+    margin-top:15px;
+    text-align:center;
+    color:green;
+    font-weight:bold;
+}

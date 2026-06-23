@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Wildlife Tourism Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>Indian Wildlife Tourism Portal</h1>
+    <p>Explore Wildlife & Bird Sanctuaries of India</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#sanctuaries">Sanctuaries</a></li>
+        <li><a href="#statistics">Statistics</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero" id="home">
+    <h2>Protecting Nature, Promoting Tourism</h2>
+    <p>Discover India's rich biodiversity and wildlife destinations.</p>
+</section>
+
+<section class="stats">
+
+    <div class="card">
+        <h3>573+</h3>
+        <p>Wildlife Sanctuaries</p>
+    </div>
+
+    <div class="card">
+        <h3>75+</h3>
+        <p>Bird Sanctuaries</p>
+    </div>
+
+    <div class="card">
+        <h3>12 Million+</h3>
+        <p>Visitors Per Year</p>
+    </div>
+
+    <div class="card">
+        <h3>₹1500 Cr+</h3>
+        <p>Tourism Revenue</p>
+    </div>
+
+</section>
+
+<section class="about" id="sanctuaries">
+    <h2>About Wildlife Tourism</h2>
+
+    <p>
+        India is home to hundreds of wildlife and bird sanctuaries
+        that preserve biodiversity while supporting eco-tourism.
+    </p>
+</section>
+
+<section class="search-section">
+
+    <h2>Search Sanctuary By State</h2>
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Enter State Name">
+
+    <button onclick="searchSanctuary()">
+        Search
+    </button>
+
+    <p id="result"></p>
+
+</section>
+
+<section class="chart-section">
+
+    <h2>Annual Tourist Visits (Millions)</h2>
+
+    <canvas id="visitorChart"></canvas>
+
+</section>
+
+<section class="table-section" id="statistics">
+
+    <h2>Popular Sanctuary Statistics</h2>
+
+    <table>
+
+        <tr>
+            <th>Sanctuary</th>
+            <th>State</th>
+            <th>Visitors</th>
+            <th>Revenue (₹ Crore)</th>
+        </tr>
+
+        <tr>
+            <td>Bharatpur Bird Sanctuary</td>
+            <td>Rajasthan</td>
+            <td>300,000+</td>
+            <td>40</td>
+        </tr>
+
+        <tr>
+            <td>Gir Wildlife Sanctuary</td>
+            <td>Gujarat</td>
+            <td>500,000+</td>
+            <td>75</td>
+        </tr>
+
+        <tr>
+            <td>Periyar Wildlife Sanctuary</td>
+            <td>Kerala</td>
+            <td>450,000+</td>
+            <td>60</td>
+        </tr>
+
+    </table>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>Email: tourism@india.gov.in</p>
+
+    <p>Phone: +91 1234567890</p>
+
+</section>
+
+<footer>
+    <p>© 2026 Indian Wildlife Tourism Department</p>
+</footer>
+
+<section class="form-section">
+
+    <h2>Tourist Visit Registration</h2>
+
+    <form id="touristForm">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter Your Name"
+            required>
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Enter Your Email"
+            required>
+
+        <input
+            type="number"
+            id="age"
+            placeholder="Enter Your Age"
+            required>
+
+        <select id="sanctuary" required>
+            <option value="">Select Sanctuary</option>
+            <option>Gir Wildlife Sanctuary</option>
+            <option>Bharatpur Bird Sanctuary</option>
+            <option>Periyar Wildlife Sanctuary</option>
+            <option>Vedanthangal Bird Sanctuary</option>
+        </select>
+
+        <input
+            type="date"
+            id="visitDate"
+            required>
+
+        <textarea
+            id="message"
+            rows="5"
+            placeholder="Additional Comments">
+        </textarea>
+
+        <button type="submit">
+            Submit
+        </button>
+
+    </form>
+
+    <p id="formMessage"></p>
+
+</section>
+
+<script src="app.js"></script>
+
+</body>
+</html>
